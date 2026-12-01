@@ -2,7 +2,7 @@
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heidysbi/modelo-atenuacion-xps/blob/main/modelo_atenuacion.ipynb)
 
-Módulo interactivo para evaluar el modelo de atenuación que desarrollé en el capítulo de L-cisteína/HOPG de mi tesis doctoral (IFIS-Litoral, CONICET–UNL). Sirve para comparar la dependencia angular medida por XPS (ARXPS) con el modelo, variando sus parámetros.
+Módulo interactivo para evaluar el modelo de atenuación desarrollado en el capítulo de L-cisteína/HOPG de la tesis doctoral (IFIS-Litoral, CONICET–UNL). Sirve para comparar la dependencia angular medida por XPS (ARXPS) con el modelo.
 
 *Interactive module (Spanish) to evaluate the minimal electron-attenuation model I developed for angle-resolved XPS of L-cysteine on HOPG, with material intercalated between graphite planes.*
 
@@ -37,7 +37,7 @@ También puedes correrlo en local con `numpy`, `matplotlib` e `ipywidgets`.
 
 ## Alcance y limitaciones
 
-Planteé el modelo de forma deliberadamente mínima, como punto de partida: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
+Como punto de partida, supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
 
 ## Cómo citar
 
