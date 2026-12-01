@@ -40,7 +40,7 @@ También puedes correrlo en local con `numpy`, `matplotlib` e `ipywidgets`.
 
 ## Alcance y limitaciones
 
-El modelo es deliberadamente mínimo y se plantea como punto de partida: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
+El modelo plantea como punto de partida: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
 
 ## Cómo citar
 
