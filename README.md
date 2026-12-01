@@ -2,13 +2,13 @@
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heidysbi/modelo-atenuacion-xps/blob/main/modelo_atenuacion.ipynb)
 
-Cuaderno interactivo que acompaña al capítulo de L-cisteína/HOPG de la tesis doctoral de Heidy Betancourt (IFIS-Litoral, CONICET–UNL). Permite comparar la dependencia angular medida por XPS (ARXPS) con un modelo mínimo de atenuación para material intercalado entre los planos del grafito.
+Módulo interactivo para evaluar el modelo de atenuación que desarrollé en el capítulo de L-cisteína/HOPG de mi tesis doctoral (IFIS-Litoral, CONICET–UNL). Sirve para comparar la dependencia angular medida por XPS (ARXPS) con el modelo, variando sus parámetros.
 
-*Interactive notebook (Spanish) comparing angle-resolved XPS intensity ratios of L-cysteine on HOPG with a minimal electron-attenuation model for material intercalated between graphite planes.*
+*Interactive module (Spanish) to evaluate the minimal electron-attenuation model I developed for angle-resolved XPS of L-cysteine on HOPG, with material intercalated between graphite planes.*
 
 ## Qué hace
 
-Si el material está **entre** los planos del grafito, al aumentar el ángulo de emisión θ el cociente (señal)/(C 1s del grafito) crece solo hasta un máximo. Si crece más, hay material **sobre** el grafito. El cuaderno calcula ese máximo y lo compara con los cocientes medidos para C no grafítico, S 2p, N 1s y O 1s.
+Si el material está **entre** los planos del grafito, al aumentar el ángulo de emisión θ el cociente (señal)/(C 1s del grafito) crece solo hasta un máximo. Si crece más, hay material **sobre** el grafito. El módulo calcula ese máximo y lo compara con los cocientes que medí para C no grafítico, S 2p, N 1s y O 1s.
 
 **Modelo.** Planos de grafito en `z = k·d` (`d = 0.335 nm`), `n` capas intercaladas en `z = (k+½)·d` y atenuación exponencial `q_i = exp(−d / (λ_i cos θ))`:
 
@@ -32,12 +32,12 @@ También puedes correrlo en local con `numpy`, `matplotlib` e `ipywidgets`.
 
 | Archivo | Descripción |
 |---|---|
-| `modelo_atenuacion.ipynb` | Cuaderno con el modelo, los datos y los controles |
+| `modelo_atenuacion.ipynb` | Módulo con el modelo, los datos y los controles |
 | `LICENSE` | Licencia MIT |
 
 ## Alcance y limitaciones
 
-El modelo es deliberadamente mínimo: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Es un punto de partida para contrastar hipótesis, no un ajuste cuantitativo.
+Planteé el modelo de forma deliberadamente mínima, como punto de partida: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
 
 ## Cómo citar
 
@@ -45,8 +45,8 @@ Betancourt, H. *Modelo de atenuación para XPS angular de L-cisteína sobre HOPG
 
 ## Licencia
 
-Código y cuaderno bajo licencia [MIT](LICENSE): libre para usar, copiar, modificar y redistribuir, con atribución.
+Código y módulo bajo licencia [MIT](LICENSE): libre para usar, copiar, modificar y redistribuir, con atribución.
 
 ## Contacto
 
-Heidy Betancourt: heidy.betancourt@santafe-conicet.gov.ar
+Heidy Betancourt, heidy.betancourt@santafe-conicet.gov.ar
