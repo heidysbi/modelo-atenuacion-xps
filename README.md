@@ -22,8 +22,8 @@ R(θ) = A · sqrt(q_S) · (1 − q_S^n)/(1 − q_S) · (1 − q_C)
 
 1. Haz clic en **Abrir en Colab** (arriba). Para ejecutarlo hace falta una cuenta de Google.
 2. Ejecuta las celdas en orden (`Entorno de ejecución → Ejecutar todo`).
-3. El cuaderno tiene cuatro secciones:
-   1. **El modelo de un vistazo:** esquema interactivo (ángulo θ, número de capas `n`, capa `k`, distancia `d` y longitud de atenuación `λ`).
+3. El cuaderno tiene cinco secciones:
+   1. **El modelo de un vistazo:** esquema interactivo de la trayectoria del electrón y de la atenuación en cada tramo (ángulo θ, número de capas `n`, capa `k`, distancia `d` y longitud de atenuación `λ`).
    2. **Una capa frente a muchas:** crecimiento `R(θ)/R(0°)` para `n = 1` (máximo), `n` intermedio y `n → ∞`, variando `n`, `λ`, θ y `d`.
    3. **Comparación con los datos:** cocientes medidos frente al máximo del modelo, con control del espesor `d_g` de la galería que aloja el material.
    4. **Supuestos y limitaciones.**
