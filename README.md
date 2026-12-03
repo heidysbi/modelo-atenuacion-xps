@@ -27,6 +27,7 @@ R(θ) = A · sqrt(q_S) · (1 − q_S^n)/(1 − q_S) · (1 − q_C)
    2. **Una capa frente a muchas:** crecimiento `R(θ)/R(0°)` para `n = 1` (máximo), `n` intermedio y `n → ∞`, variando `n`, `λ`, θ y `d`.
    3. **Comparación con los datos:** cocientes medidos frente al máximo del modelo, con control del espesor `d_g` de la galería que aloja el material.
    4. **Supuestos y limitaciones.**
+   5. **Desarrollo matemático completo** (opcional), con la verificación numérica del ajuste.
 
 También puede ejecutarse en local con `numpy`, `matplotlib` e `ipywidgets`.
 
