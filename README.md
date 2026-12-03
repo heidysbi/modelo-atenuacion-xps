@@ -62,13 +62,7 @@ $A$ no depende del ángulo y se elimina al normalizar cada cociente a su valor a
 
 **Supuestos:** recubrimiento uniforme en cada capa; solo los planos de grafito atenúan; $\lambda$ independiente de la dirección; sin material sobre la superficie. El modelo sirve para **contrastar hipótesis**, no para cuantificar la fracción intercalada.
 
-## Contenido del repositorio
 
-| Archivo | Descripción |
-|:--|:--|
-| `modelo_atenuacion.ipynb` | Módulo con el modelo, los datos y los controles |
-| `esquema.png` | Esquema del modelo (imagen de este README) |
-| `LICENSE` | Licencia MIT |
 
 ## Cómo citar
 
