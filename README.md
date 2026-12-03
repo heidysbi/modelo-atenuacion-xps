@@ -2,13 +2,13 @@
 
 [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/heidysbi/modelo-atenuacion-xps/blob/main/modelo_atenuacion.ipynb)
 
-Módulo interactivo para evaluar el modelo de atenuación desarrollado en el capítulo de L-cisteína/HOPG de la tesis doctoral (IFIS-Litoral, CONICET–UNL). Sirve para comparar la dependencia angular medida por XPS (ARXPS) con el modelo, variando sus parámetros.
+Módulo interactivo para evaluar el modelo de atenuación desarrollado en el capítulo de L-cisteína/HOPG de la tesis doctoral (IFIS-Litoral, CONICET–UNL). Permite comparar la dependencia angular medida por XPS (ARXPS) con el modelo, variando sus parámetros.
 
-*Interactive module (Spanish) to evaluate the minimal electron-attenuation model developed for angle-resolved XPS of L-cysteine on HOPG, with material intercalated between graphite planes.*
+*Interactive module (Spanish) to evaluate a minimal electron-attenuation model for angle-resolved XPS of L-cysteine on HOPG, testing whether the measured angular dependence is compatible with material intercalated between graphite planes.*
 
 ## Qué hace
 
-Si el material está **entre** los planos del grafito, al aumentar el ángulo de emisión θ el cociente (señal)/(C 1s del grafito) crece solo hasta un máximo. Si crece más, hay material **sobre** el grafito. El módulo calcula ese máximo y lo compara con los cocientes medidos para C no grafítico, S 2p, N 1s y O 1s.
+Al aumentar el ángulo de emisión θ, el cociente (señal)/(C 1s del grafito) crece si el material está, en promedio, más cerca de la superficie que el grafito sondeado. Ese crecimiento puede deberse a material **sobre** el grafito o a material **intercalado** en las primeras capas, pero el material solo intercalado tiene un crecimiento máximo. El módulo calcula ese máximo y lo compara con los cocientes medidos para C no grafítico, S 2p, N 1s y O 1s: un crecimiento mayor indica material sobre el grafito.
 
 **Modelo.** Planos de grafito en `z = k·d` (`d = 0.335 nm`), `n` capas intercaladas en `z = (k+½)·d` y atenuación exponencial `q_i = exp(−d / (λ_i cos θ))`:
 
@@ -16,20 +16,19 @@ Si el material está **entre** los planos del grafito, al aumentar el ángulo de
 R(θ) = A · sqrt(q_S) · (1 − q_S^n)/(1 − q_S) · (1 − q_C)
 ```
 
-`A` no depende del ángulo y se elimina al dividir cada cociente por su valor a 0°. Las longitudes de atenuación `λ` salen de la fórmula TPP-2M (Tanuma, Powell y Penn), sin parámetros ajustables.
+`A` no depende del ángulo y se elimina al dividir cada cociente por su valor a 0°. Las longitudes de atenuación `λ` se calculan con la fórmula TPP-2M (Tanuma, Powell y Penn), sin parámetros ajustables.
 
 ## Cómo usarlo
 
-1. Haz clic en **Abrir en Colab** (arriba).
+1. Haz clic en **Abrir en Colab** (arriba). Para ejecutarlo hace falta una cuenta de Google.
 2. Ejecuta las celdas en orden (`Entorno de ejecución → Ejecutar todo`).
-3. El cuaderno va paso a paso, y cada punto tiene sus propios controles:
-   - **Esquema:** ángulo θ, número de capas `n`, capa `k`, distancia `d` y longitud de atenuación `λ`.
-   - **Punto 1:** cómo cambia la señal que sobrevive con `λ`, θ y `d`.
-   - **Punto 2:** una capa (`n = 1`) frente a muchas (`n → ∞`), con `λ_S`, `λ_C`, θ y `d`.
-   - **Punto 3:** la constante `A` desaparece al normalizar a 0°.
-   - **Punto 4:** comparación con los datos a 40°, variando el espesor `dg` de la galería que aloja el material.
+3. El cuaderno tiene cuatro secciones:
+   1. **El modelo de un vistazo:** esquema interactivo (ángulo θ, número de capas `n`, capa `k`, distancia `d` y longitud de atenuación `λ`).
+   2. **Una capa frente a muchas:** crecimiento `R(θ)/R(0°)` para `n = 1` (máximo), `n` intermedio y `n → ∞`, variando `n`, `λ`, θ y `d`.
+   3. **Comparación con los datos:** cocientes medidos frente al máximo del modelo, con control del espesor `d_g` de la galería que aloja el material.
+   4. **Supuestos y limitaciones.**
 
-También puedes correrlo en local con `numpy`, `matplotlib` e `ipywidgets`.
+También puede ejecutarse en local con `numpy`, `matplotlib` e `ipywidgets`.
 
 ## Contenido
 
@@ -40,11 +39,11 @@ También puedes correrlo en local con `numpy`, `matplotlib` e `ipywidgets`.
 
 ## Alcance y limitaciones
 
-El modelo plantea como punto de partida: supone recubrimiento uniforme en cada capa, que solo se atenúa la señal al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay adsorbatos en la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste. Sirve para contrastar hipótesis, no para un ajuste cuantitativo.
+El modelo es deliberadamente mínimo: supone recubrimiento uniforme en cada capa, que la señal solo se atenúa al cruzar los planos de grafito, que `λ` no depende de la dirección de emisión y que no hay material sobre la superficie. Las barras de error de los datos son solo la incertidumbre estadística del ajuste; la variación entre ángulos vecinos es mayor. Sirve para contrastar hipótesis, no para cuantificar la fracción intercalada.
 
 ## Cómo citar
 
-Betancourt, H. *Modelo de atenuación para XPS angular de L-cisteína sobre HOPG* (2026). Material suplementario de la tesis doctoral, Universidad Nacional del Litoral. https://github.com/heidysbi/modelo-atenuacion-xps
+Betancourt-Infante, H. S. *Modelo de atenuación para XPS angular de L-cisteína sobre HOPG* (2026). Material suplementario de la tesis doctoral, Universidad Nacional del Litoral. https://github.com/heidysbi/modelo-atenuacion-xps
 
 ## Licencia
 
@@ -52,4 +51,4 @@ Código y módulo bajo licencia [MIT](LICENSE): libre para usar, copiar, modific
 
 ## Contacto
 
-Heidy Betancourt, heidy.betancourt@santafe-conicet.gov.ar
+Heidy Betancourt-Infante, heidy.betancourt@santafe-conicet.gov.ar
