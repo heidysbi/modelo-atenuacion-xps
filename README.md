@@ -58,7 +58,7 @@ $$
 R(\theta) = A\,\sqrt{q_S}\,\frac{1-q_S^{\,n}}{1-q_S}\,(1-q_C)
 $$
 
-$A$ no depende del ángulo y se elimina al normalizar cada cociente a su valor a 0°. Las longitudes de atenuación $\lambda$ se calculan con TPP-2M (Tanuma, Powell y Penn), **sin parámetros ajustables**.
+$A$ no depende del ángulo y se elimina al normalizar cada cociente a su valor a 0°. Las longitudes de atenuación $\lambda$ se calculan con TPP-2M (Tanuma, Powell y Penn) en el grafito, porque los electrones emitidos por el material intercalado atraviesan planos de grafito, **sin parámetros ajustables**.
 
 **Supuestos:** recubrimiento uniforme en cada capa; solo los planos de grafito atenúan; $\lambda$ independiente de la dirección; sin material sobre la superficie. El modelo sirve para **contrastar hipótesis**, no para cuantificar la fracción intercalada.
 
